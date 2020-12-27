@@ -41,6 +41,12 @@ __마크다운__
 [Naver](https://naver.com "링크 설명 작성하기.")\
 
 구글 홈페이지: https://google.com\
-네이버 홈페이지: https://naver.com
+네이버 홈페이지: https://naver.com\
 
 [참조링크] https://naver.com "네이버로 이동합니다!"
+-----------------------------------------------
+<strong>이미지\
+
+![naver logo](https://search.naver.com/search.naver?where=image&sm=tab_jum&query=%EB%84%A4%EC%9D%B4%EB%B2%84#imgId=image_sas%3Ablog135380326%7C15%7C222146004657_576319100 "네이버 이미지 링크")\
+
+![Kayak][logo]
