@@ -37,5 +37,5 @@ __마크다운__
  + 더하기(plus sign)
 -----------------------------------------------
 <strong>링크(Links)\
-[google](https://google.com)
-[Naver](https://naver.com)
+[google](https://google.com)\
+[Naver](https://naver.com "링크 설명 작성하기.")
