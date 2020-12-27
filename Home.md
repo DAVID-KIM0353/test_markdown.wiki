@@ -43,10 +43,11 @@ __마크다운__
 구글 홈페이지: https://google.com\
 네이버 홈페이지: https://naver.com\
 
-[참조링크] https://naver.com "네이버로 이동합니다!"
+[참조링크] https://naver.com "네이버로 이동합니다!"\
 -----------------------------------------------
 <strong>이미지\
 
 ![naver logo](https://postfiles.pstatic.net/MjAyMDExMTZfMTcz/MDAxNjA1NTI0NDg1ODQ2.ydL-0uPqP568TSl4WFw2YwTdXD-eQFRNgLW-QzrvqdAg.Q-8PqVawExj4TohLXMA2T4PSGYRxl4pb_CLTRcfNWgYg.PNG.kjh44231/SE-f64506c3-b472-4100-8e9e-1d148e9ae1e6.png?type=w966 "네이버 이미지 링크")\
 
-![Kayak][logo]
+![명지대 로고](https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20131018_191%2Fg_nesa_1382025379741yI1k7_JPEG%2F%25B8%25ED%25C1%25F6%25B4%25EB%25C7%25D0%25B1%25B3%25281%2529.jpg&type=a340, "명지대 로고 이미지 링크")\
+
