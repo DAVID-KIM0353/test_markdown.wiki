@@ -12,4 +12,7 @@ __마크다운__
 
 ### This is an H3.
 > This is first blockqute.
->> This is second blockqute.
+>> This is second blockqute.\
+
+- 취소선 : (tilde)~~
+
