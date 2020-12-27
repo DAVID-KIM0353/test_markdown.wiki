@@ -3,6 +3,10 @@ Welcome to the test_markdown wiki!
 ----------------
 ## This is an H2.
 ----------------
+*마크다운
+_마크다운_
+**마크다운
+__마크다운__
 ### This is an H3.
 > This is first blockqute.
 >> This is second blockqute.
