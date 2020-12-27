@@ -7,6 +7,9 @@ Welcome to the test_markdown wiki!
 _마크다운_\
 **마크다운**\
 __마크다운__
+
+- 이탈릭체와 두꺼움을 같이
+**__마크다운__
 ### This is an H3.
 > This is first blockqute.
 >> This is second blockqute.
