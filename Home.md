@@ -14,5 +14,5 @@ __마크다운__
 > This is first blockqute.
 >> This is second blockqute.\
 
-- 취소선 : (tilde)~~
+- 취소선 : ~~(tilde)~~
 
