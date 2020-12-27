@@ -36,5 +36,5 @@ __마크다운__
  * 별표(asterisks)
  + 더하기(plus sign)
 -----------------------------------------------
-<strong>링크(Links)
-<a> markdown
+<strong>링크(Links)\
+[google](https://google.com)
