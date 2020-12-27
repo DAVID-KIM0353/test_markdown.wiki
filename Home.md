@@ -47,6 +47,6 @@ __마크다운__
 -----------------------------------------------
 <strong>이미지\
 
-![naver logo](https://search.naver.com/search.naver?where=image&sm=tab_jum&query=%EB%84%A4%EC%9D%B4%EB%B2%84#imgId=image_sas%3Ablog135380326%7C15%7C222146004657_576319100 "네이버 이미지 링크")\
+![naver logo](https://postfiles.pstatic.net/MjAyMDExMTZfMTcz/MDAxNjA1NTI0NDg1ODQ2.ydL-0uPqP568TSl4WFw2YwTdXD-eQFRNgLW-QzrvqdAg.Q-8PqVawExj4TohLXMA2T4PSGYRxl4pb_CLTRcfNWgYg.PNG.kjh44231/SE-f64506c3-b472-4100-8e9e-1d148e9ae1e6.png?type=w966 "네이버 이미지 링크")\
 
 ![Kayak][logo]
