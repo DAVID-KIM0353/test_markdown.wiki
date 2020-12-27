@@ -38,4 +38,7 @@ __마크다운__
 -----------------------------------------------
 <strong>링크(Links)\
 [google](https://google.com)\
-[Naver](https://naver.com "링크 설명 작성하기.")
+[Naver](https://naver.com "링크 설명 작성하기.")\
+
+구글 홈페이지: https://google.com
+네이버 홈페이지: https://naver.com
