@@ -51,3 +51,6 @@ __마크다운__
 
 ![명지대 로고](https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20131018_191%2Fg_nesa_1382025379741yI1k7_JPEG%2F%25B8%25ED%25C1%25F6%25B4%25EB%25C7%25D0%25B1%25B3%25281%2529.jpg&type=a340 "명지대 로고 이미지 링크")\
 
+- 사이즈 조절 기능은 없기 때문에 <img width="" height=""></img>를 이용한다.\
+<img src="/path/to/img.jpg" width="450px" height="300px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
+<img src="/path/to/img.jpg" width="40%" height="30%" title="px(픽셀) 크기 설정" alt="RubberDuck"></img>
